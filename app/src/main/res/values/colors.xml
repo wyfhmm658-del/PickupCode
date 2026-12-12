@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="pdd_red">#E02E24</color>
+    <color name="taobao_orange">#FF6600</color>
+    <color name="bg">#F5F5F7</color>
+    <color name="card">#FFFFFF</color>
+    <color name="code_text">#C62828</color>
+    <color name="text_primary">#222222</color>
+    <color name="text_secondary">#888888</color>
+    <color name="accent">#6750A4</color>
+    <color name="divider">#EEEEEE</color>
+    <!-- API 连通性测试状态：绿=可用，灰=不可用/未测试，蓝=测试中 -->
+    <color name="status_ok">#2E7D32</color>
+    <color name="status_ok_bg">#E8F5E9</color>
+    <color name="status_fail">#888888</color>
+    <color name="status_fail_bg">#EFEFF2</color>
+    <color name="status_testing">#1565C0</color>
+    <color name="status_testing_bg">#E3F2FD</color>
+</resources>

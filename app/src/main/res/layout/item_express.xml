@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 苹果风格圆角卡片：一个已关注的快递包裹 -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_card_rounded"
+    android:layout_marginStart="12dp"
+    android:layout_marginEnd="12dp"
+    android:paddingStart="14dp"
+    android:paddingEnd="14dp"
+    android:paddingTop="12dp"
+    android:paddingBottom="12dp">
+
+    <!-- 第一行：快递公司 + 状态标签 + 删除 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/ex_company"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="圆通快递"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary" />
+
+        <TextView
+            android:id="@+id/ex_state"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:text="运输中"
+            android:textSize="12sp"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/bg_state_tag"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:paddingTop="2dp"
+            android:paddingBottom="2dp" />
+
+        <Space
+            android:layout_width="0dp"
+            android:layout_height="1dp"
+            android:layout_weight="1" />
+
+        <ImageButton
+            android:id="@+id/ex_delete"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@drawable/ic_delete"
+            android:background="?android:attr/selectableItemBackgroundBorderless"
+            android:contentDescription="@string/menu_delete"
+            android:scaleType="fitCenter"
+            android:padding="6dp" />
+    </LinearLayout>
+
+    <!-- 第二行：单号（可复制） -->
+    <TextView
+        android:id="@+id/ex_no"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="YT1234567890123"
+        android:textSize="13sp"
+        android:textColor="@color/text_secondary" />
+
+    <!-- 取件码（提取到才显示，醒目） -->
+    <LinearLayout
+        android:id="@+id/ex_pickup_box"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@drawable/bg_pickup_highlight"
+        android:paddingStart="10dp"
+        android:paddingEnd="10dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:layout_marginTop="8dp"
+        android:visibility="gone">
+
+        <TextView
+            android:id="@+id/ex_pickup_code"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="5-3-5736"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="@color/code_text" />
+
+        <Button
+            android:id="@+id/ex_import"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:minWidth="0dp"
+            android:paddingStart="12dp"
+            android:paddingEnd="12dp"
+            android:text="@string/express_import"
+            android:textSize="13sp"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/bg_btn_accent" />
+    </LinearLayout>
+
+    <!-- 最新轨迹 + 取件点 -->
+    <TextView
+        android:id="@+id/ex_latest"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="最新轨迹"
+        android:textSize="13sp"
+        android:textColor="@color/text_primary"
+        android:maxLines="2"
+        android:ellipsize="end" />
+
+    <!-- 备注 + 更新时间 -->
+    <TextView
+        android:id="@+id/ex_meta"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="更新于 11-27 08:00"
+        android:textSize="11sp"
+        android:textColor="#AAAAAA"
+        android:singleLine="true" />
+
+    <!-- 展开查看全部轨迹 -->
+    <TextView
+        android:id="@+id/ex_expand"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:text="@string/express_expand"
+        android:textSize="12sp"
+        android:textColor="@color/accent"
+        android:gravity="center" />
+
+    <!-- 完整轨迹容器（点击展开） -->
+    <LinearLayout
+        android:id="@+id/ex_trace_box"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:visibility="gone"
+        android:layout_marginTop="8dp" />
+
+</LinearLayout>

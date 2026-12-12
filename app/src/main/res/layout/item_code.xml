@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 单条取件码：紧凑圆角卡片。信息在左，三点在右侧靠里，圆圈在最右 -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:background="@drawable/bg_card_rounded"
+    android:paddingStart="12dp"
+    android:paddingEnd="8dp"
+    android:paddingTop="8dp"
+    android:paddingBottom="8dp">
+
+    <!-- 取件码信息：两行（大字取件码 + 地址时间） -->
+    <LinearLayout
+        android:id="@+id/code_touch"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:background="?android:attr/selectableItemBackground">
+
+        <!-- 第一行：取件码大字 +（备注小字，跟在后面） -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="bottom">
+
+            <TextView
+                android:id="@+id/code_value"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="322-6-3124"
+                android:textSize="20sp"
+                android:textStyle="bold"
+                android:textColor="@color/text_primary"
+                android:singleLine="true" />
+
+            <TextView
+                android:id="@+id/code_remark"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:layout_marginStart="6dp"
+                android:layout_marginBottom="2dp"
+                android:text="（买的什么）"
+                android:textSize="12sp"
+                android:maxLines="1"
+                android:ellipsize="end"
+                android:textColor="@color/text_secondary"
+                android:visibility="gone" />
+        </LinearLayout>
+
+        <!-- 第二行：地址 + 时间 -->
+        <TextView
+            android:id="@+id/code_note"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="3dp"
+            android:text="圆通 · 和谐小区南门菜鸟驿站"
+            android:textSize="12sp"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:textColor="@color/text_secondary" />
+    </LinearLayout>
+
+    <!-- 三点菜单：右侧靠里 -->
+    <ImageButton
+        android:id="@+id/btn_more"
+        android:layout_width="34dp"
+        android:layout_height="40dp"
+        android:src="@drawable/ic_more"
+        android:background="?android:attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/more_actions"
+        android:scaleType="fitCenter" />
+
+    <!-- 空心圆圈：最右侧，点一下变对号的同时签收（删除）该条 -->
+    <CheckBox
+        android:id="@+id/cb_item"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:button="@drawable/selector_check"
+        android:minWidth="0dp"
+        android:minHeight="0dp"
+        android:paddingStart="2dp"
+        android:paddingEnd="2dp"
+        android:contentDescription="@string/menu_delete" />
+
+</LinearLayout>

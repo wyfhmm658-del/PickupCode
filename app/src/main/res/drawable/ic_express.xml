@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- 卡车车身 -->
+    <path
+        android:pathData="M2,7 L13,7 L13,15 L2,15 Z"
+        android:strokeColor="@color/accent"
+        android:strokeWidth="1.8"
+        android:strokeLineJoin="round"
+        android:fillColor="@android:color/transparent" />
+    <!-- 车头 -->
+    <path
+        android:pathData="M13,10 L17,10 L20,13 L20,15 L13,15 Z"
+        android:strokeColor="@color/accent"
+        android:strokeWidth="1.8"
+        android:strokeLineJoin="round"
+        android:fillColor="@android:color/transparent" />
+    <!-- 车轮 -->
+    <path
+        android:pathData="M7,15 A2,2 0 1,0 7,15.01 M17,15 A2,2 0 1,0 17,15.01"
+        android:strokeColor="@color/accent"
+        android:strokeWidth="1.8"
+        android:fillColor="@android:color/transparent" />
+</vector>

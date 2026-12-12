@@ -1,0 +1,32 @@
+<resources>
+    <!-- 主程序主题：浅色无标题栏 -->
+    <style name="Theme.PickupCode" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:colorPrimary">#E02E24</item>
+        <item name="android:colorAccent">#FF6600</item>
+        <item name="android:windowBackground">#FAFAFA</item>
+    </style>
+
+    <!-- 圆角对话框主题：iOS 风格圆角弹窗 -->
+    <style name="Theme.RoundedDialog" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/bg_dialog_rounded</item>
+        <item name="android:background">@android:color/transparent</item>
+        <item name="android:windowMinWidthMajor">78%</item>
+        <item name="android:windowMinWidthMinor">78%</item>
+    </style>
+
+    <!-- 鸿蒙风格大圆角对话框主题：28dp 圆角弹窗 -->
+    <style name="Theme.HarmonyDialog" parent="android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/bg_dialog_harmony</item>
+        <item name="android:background">@android:color/transparent</item>
+        <item name="android:windowMinWidthMajor">86%</item>
+        <item name="android:windowMinWidthMinor">86%</item>
+    </style>
+
+    <!-- 跳转页主题：完全透明、无界面、无动画，启动即跳转不闪屏 -->
+    <style name="Theme.NoDisplay" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowAnimationStyle">@null</item>
+        <item name="android:windowNoDisplay">true</item>
+    </style>
+</resources>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ListView 布局动画：每项依次 duang 入场，间隔 90ms -->
+<layoutAnimation xmlns:android="http://schemas.android.com/apk/res/android"
+    android:animation="@anim/duang_item"
+    android:animationOrder="normal"
+    android:delay="0.18" />

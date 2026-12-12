@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 苹果风格圆角卡片：已签收取件码 -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_card_rounded"
+    android:paddingStart="14dp"
+    android:paddingEnd="14dp"
+    android:paddingTop="10dp"
+    android:paddingBottom="10dp">
+
+    <!-- 第一行：取件码 +（备注）+ 已签收时间 -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical">
+
+        <TextView
+            android:id="@+id/h_code"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="322-6-3124"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"
+            android:singleLine="true" />
+
+        <TextView
+            android:id="@+id/h_remark"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginStart="6dp"
+            android:text="（买的什么）"
+            android:textSize="12sp"
+            android:maxLines="1"
+            android:ellipsize="end"
+            android:textColor="@color/text_secondary"
+            android:visibility="gone" />
+
+        <TextView
+            android:id="@+id/h_signed"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="6dp"
+            android:text="签收于 11-26 12:00"
+            android:textSize="11sp"
+            android:singleLine="true"
+            android:textColor="@color/accent" />
+    </LinearLayout>
+
+    <!-- 第二行：取件地址 -->
+    <TextView
+        android:id="@+id/h_note"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="圆通 · 和谐小区南门菜鸟驿站"
+        android:textSize="13sp"
+        android:maxLines="1"
+        android:ellipsize="end"
+        android:textColor="@color/text_secondary" />
+
+    <!-- 第三行：录入时间 -->
+    <TextView
+        android:id="@+id/h_added"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="3dp"
+        android:text="录入于 11-25 10:47"
+        android:textSize="11sp"
+        android:singleLine="true"
+        android:textColor="#AAAAAA"
+        android:visibility="gone" />
+
+</LinearLayout>

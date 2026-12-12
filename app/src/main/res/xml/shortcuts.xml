@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <shortcut
+        android:shortcutId="pdd"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/short_pdd"
+        android:shortcutLongLabel="@string/short_pdd">
+
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetPackage="com.local.pickupcode"
+            android:targetClass="com.local.pickupcode.MainActivity">
+            <extra android:name="platform" android:value="pdd" />
+        </intent>
+
+    </shortcut>
+
+    <shortcut
+        android:shortcutId="taobao"
+        android:enabled="true"
+        android:icon="@mipmap/ic_launcher"
+        android:shortcutShortLabel="@string/short_taobao"
+        android:shortcutLongLabel="@string/short_taobao">
+
+        <intent
+            android:action="android.intent.action.MAIN"
+            android:targetPackage="com.local.pickupcode"
+            android:targetClass="com.local.pickupcode.MainActivity">
+            <extra android:name="platform" android:value="taobao" />
+        </intent>
+
+    </shortcut>
+
+</shortcuts>

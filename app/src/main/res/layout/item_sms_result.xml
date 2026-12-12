@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@drawable/bg_card_rounded"
+    android:layout_marginStart="4dp"
+    android:layout_marginEnd="4dp"
+    android:padding="12dp">
+
+    <TextView
+        android:id="@+id/tv_sms_code"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="322-6-3124"
+        android:textSize="23sp"
+        android:textStyle="bold"
+        android:textColor="@color/code_text" />
+
+    <TextView
+        android:id="@+id/tv_sms_note"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="圆通快递 · 和谐小区南门菜鸟驿站 · 尾号4174"
+        android:textSize="14sp"
+        android:textColor="@color/text_primary"
+        android:layout_marginTop="2dp" />
+
+    <TextView
+        android:id="@+id/tv_sms_raw"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="【圆通快递】凭322-6-3124到和谐小区南门菜鸟驿站取尾号4174包裹"
+        android:textSize="12sp"
+        android:textColor="@color/text_secondary"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/tv_sms_state"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="已导入"
+        android:textSize="12sp"
+        android:textColor="@color/accent"
+        android:gravity="end"
+        android:layout_marginTop="2dp" />
+
+</LinearLayout>

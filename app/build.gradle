@@ -1,0 +1,48 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.local.pickupcode'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.local.pickupcode"
+        minSdk 24
+        targetSdk 34
+        versionCode 9
+        versionName "2.0"
+    }
+
+    // 正式签名（Release）：消除部分小米/澎湃系统对 debug 签名 App 小组件的隐藏限制
+    signingConfigs {
+        release {
+            storeFile file('release-key.jks')
+            storePassword 'Pickup@2024'
+            keyAlias 'pickupkey'
+            keyPassword 'Pickup@2024'
+        }
+    }
+
+    buildTypes {
+        release {
+            // R8 代码压缩 + 资源压缩：剔除未用代码/资源，减小安装包体积
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            signingConfig signingConfigs.release
+        }
+        debug {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    // 仅使用 Android 框架自带组件（AppCompatActivity / AppWidgetProvider 等），无第三方依赖
+}

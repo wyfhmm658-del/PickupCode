@@ -1,0 +1,13 @@
+# Gradle / Android 构建缓存
+.gradle/
+build/
+app/build/
+*.iml
+.idea/
+
+# 本机 SDK 路径（各人不同，勿提交）
+local.properties
+
+# 系统 / 编辑器
+.DS_Store
+*.swp
